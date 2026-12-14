@@ -1,0 +1,17 @@
+{
+  "features": {
+    "referral_program": true
+  },
+  "experiments": {
+    "battery_card_copy": {
+      "enabled": true,
+      "variants": ["control", "personal"],
+      "weights": [50, 50]
+    },
+    "referral_trigger": {
+      "enabled": true,
+      "variants": ["settings_entry", "savings_moment"],
+      "weights": [50, 50]
+    }
+  }
+}
