@@ -81,7 +81,7 @@ def main():
     fixture = {
         "household": {
             "id": "hh-1001",
-            "ownerUserId": "user-1001",
+            "ownerUserId": "user-1005",
             "displayName": "Demo household",
         },
         "readings": readings,

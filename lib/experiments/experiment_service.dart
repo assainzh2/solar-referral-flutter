@@ -6,8 +6,14 @@ import 'feature_flags.dart';
 
 /// The variant a user sees in one experiment.
 class Assignment {
-  const Assignment({required this.experimentKey, required this.variant, required this.isActive});
+  const Assignment({
+    required this.userId,
+    required this.experimentKey,
+    required this.variant,
+    required this.isActive,
+  });
 
+  final String userId;
   final String experimentKey;
   final String variant;
 
@@ -44,6 +50,7 @@ class ExperimentService {
   }
 
   Assignment assignmentFor(String userId, ExperimentConfig config) => Assignment(
+    userId: userId,
     experimentKey: config.key,
     variant: config.enabled
         ? assign(userId, config.key, config.variants, config.weights)

@@ -12,5 +12,11 @@ abstract final class ReferralTrigger {
   static const savingsMoment = 'savings_moment';
 }
 
+/// What users see when an experiment is missing from remote config.
+const controlVariants = {
+  BatteryCardCopy.key: BatteryCardCopy.control,
+  ReferralTrigger.key: ReferralTrigger.settingsEntry,
+};
+
 /// Feature flag that switches the whole referral programme on or off.
 const referralProgramFlag = 'referral_program';
