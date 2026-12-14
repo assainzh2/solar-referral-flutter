@@ -21,6 +21,16 @@
   <meta name="description" content="Solar Home – see what your solar panels save and what a battery would add.">
 
   <!--
+    Match the page behind the Flutter canvas to the app's dark scaffold
+    background (ColorScheme.fromSeed(0xFF2F7D5B, dark).surface), so areas the
+    canvas doesn't cover, such as the notch side in landscape, aren't white.
+  -->
+  <meta name="theme-color" content="#0F1511">
+  <style>
+    html, body { background-color: #0F1511; }
+  </style>
+
+  <!--
     Uncomment the tag below to lay the app out underneath the parts of the
     screen that the device obstructs, such as a display cutout, the rounded
     corners of the screen, or a home indicator.
