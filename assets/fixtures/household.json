@@ -1,0 +1,5049 @@
+{
+ "household": {
+  "id": "hh-1001",
+  "ownerUserId": "user-1001",
+  "displayName": "Demo household"
+ },
+ "readings": [
+  {
+   "hour": "2026-06-01T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.346,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-01T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.309,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.082
+  },
+  {
+   "hour": "2026-06-01T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.324,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-01T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.327,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-01T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.367,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-01T05:00",
+   "productionKwh": 0.154,
+   "consumptionKwh": 0.369,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-01T06:00",
+   "productionKwh": 0.779,
+   "consumptionKwh": 0.737,
+   "exportKwh": 0.042,
+   "priceEurPerKwh": 0.114
+  },
+  {
+   "hour": "2026-06-01T07:00",
+   "productionKwh": 1.604,
+   "consumptionKwh": 0.762,
+   "exportKwh": 0.842,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-01T08:00",
+   "productionKwh": 2.499,
+   "consumptionKwh": 0.892,
+   "exportKwh": 1.607,
+   "priceEurPerKwh": 0.121
+  },
+  {
+   "hour": "2026-06-01T09:00",
+   "productionKwh": 3.433,
+   "consumptionKwh": 0.31,
+   "exportKwh": 3.123,
+   "priceEurPerKwh": 0.102
+  },
+  {
+   "hour": "2026-06-01T10:00",
+   "productionKwh": 3.874,
+   "consumptionKwh": 0.309,
+   "exportKwh": 3.565,
+   "priceEurPerKwh": 0.039
+  },
+  {
+   "hour": "2026-06-01T11:00",
+   "productionKwh": 4.646,
+   "consumptionKwh": 0.373,
+   "exportKwh": 4.273,
+   "priceEurPerKwh": 0.008
+  },
+  {
+   "hour": "2026-06-01T12:00",
+   "productionKwh": 4.902,
+   "consumptionKwh": 0.729,
+   "exportKwh": 4.173,
+   "priceEurPerKwh": -0.008
+  },
+  {
+   "hour": "2026-06-01T13:00",
+   "productionKwh": 5.196,
+   "consumptionKwh": 0.635,
+   "exportKwh": 4.561,
+   "priceEurPerKwh": -0.012
+  },
+  {
+   "hour": "2026-06-01T14:00",
+   "productionKwh": 4.373,
+   "consumptionKwh": 0.393,
+   "exportKwh": 3.98,
+   "priceEurPerKwh": -0.001
+  },
+  {
+   "hour": "2026-06-01T15:00",
+   "productionKwh": 3.945,
+   "consumptionKwh": 0.358,
+   "exportKwh": 3.587,
+   "priceEurPerKwh": 0.032
+  },
+  {
+   "hour": "2026-06-01T16:00",
+   "productionKwh": 3.313,
+   "consumptionKwh": 0.372,
+   "exportKwh": 2.941,
+   "priceEurPerKwh": 0.062
+  },
+  {
+   "hour": "2026-06-01T17:00",
+   "productionKwh": 2.488,
+   "consumptionKwh": 1.135,
+   "exportKwh": 1.353,
+   "priceEurPerKwh": 0.167
+  },
+  {
+   "hour": "2026-06-01T18:00",
+   "productionKwh": 1.696,
+   "consumptionKwh": 1.247,
+   "exportKwh": 0.449,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-01T19:00",
+   "productionKwh": 0.719,
+   "consumptionKwh": 1.307,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-01T20:00",
+   "productionKwh": 0.158,
+   "consumptionKwh": 1.211,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.167
+  },
+  {
+   "hour": "2026-06-01T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.411,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-01T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.331,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.104
+  },
+  {
+   "hour": "2026-06-01T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.387,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-02T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.345,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-02T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.354,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.073
+  },
+  {
+   "hour": "2026-06-02T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.305,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-02T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.328,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.078
+  },
+  {
+   "hour": "2026-06-02T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.307,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-02T05:00",
+   "productionKwh": 0.169,
+   "consumptionKwh": 0.406,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-02T06:00",
+   "productionKwh": 0.902,
+   "consumptionKwh": 0.805,
+   "exportKwh": 0.097,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-02T07:00",
+   "productionKwh": 1.729,
+   "consumptionKwh": 0.986,
+   "exportKwh": 0.743,
+   "priceEurPerKwh": 0.129
+  },
+  {
+   "hour": "2026-06-02T08:00",
+   "productionKwh": 2.611,
+   "consumptionKwh": 0.775,
+   "exportKwh": 1.836,
+   "priceEurPerKwh": 0.115
+  },
+  {
+   "hour": "2026-06-02T09:00",
+   "productionKwh": 3.559,
+   "consumptionKwh": 0.357,
+   "exportKwh": 3.202,
+   "priceEurPerKwh": 0.1
+  },
+  {
+   "hour": "2026-06-02T10:00",
+   "productionKwh": 4.357,
+   "consumptionKwh": 0.298,
+   "exportKwh": 4.059,
+   "priceEurPerKwh": 0.027
+  },
+  {
+   "hour": "2026-06-02T11:00",
+   "productionKwh": 5.008,
+   "consumptionKwh": 0.367,
+   "exportKwh": 4.641,
+   "priceEurPerKwh": 0.008
+  },
+  {
+   "hour": "2026-06-02T12:00",
+   "productionKwh": 5.579,
+   "consumptionKwh": 0.67,
+   "exportKwh": 4.909,
+   "priceEurPerKwh": -0.016
+  },
+  {
+   "hour": "2026-06-02T13:00",
+   "productionKwh": 5.568,
+   "consumptionKwh": 0.565,
+   "exportKwh": 5.003,
+   "priceEurPerKwh": -0.01
+  },
+  {
+   "hour": "2026-06-02T14:00",
+   "productionKwh": 5.331,
+   "consumptionKwh": 0.405,
+   "exportKwh": 4.926,
+   "priceEurPerKwh": 0.004
+  },
+  {
+   "hour": "2026-06-02T15:00",
+   "productionKwh": 4.447,
+   "consumptionKwh": 0.346,
+   "exportKwh": 4.101,
+   "priceEurPerKwh": 0.021
+  },
+  {
+   "hour": "2026-06-02T16:00",
+   "productionKwh": 3.787,
+   "consumptionKwh": 0.305,
+   "exportKwh": 3.482,
+   "priceEurPerKwh": 0.06
+  },
+  {
+   "hour": "2026-06-02T17:00",
+   "productionKwh": 2.635,
+   "consumptionKwh": 1.134,
+   "exportKwh": 1.501,
+   "priceEurPerKwh": 0.167
+  },
+  {
+   "hour": "2026-06-02T18:00",
+   "productionKwh": 1.646,
+   "consumptionKwh": 1.063,
+   "exportKwh": 0.583,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-02T19:00",
+   "productionKwh": 0.802,
+   "consumptionKwh": 1.222,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-02T20:00",
+   "productionKwh": 0.177,
+   "consumptionKwh": 1.331,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-02T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.214,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.167
+  },
+  {
+   "hour": "2026-06-02T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.401,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.11
+  },
+  {
+   "hour": "2026-06-02T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.357,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.092
+  },
+  {
+   "hour": "2026-06-03T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.388,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-03T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.361,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-03T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.342,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-03T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.39,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.076
+  },
+  {
+   "hour": "2026-06-03T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.309,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.087
+  },
+  {
+   "hour": "2026-06-03T05:00",
+   "productionKwh": 0.076,
+   "consumptionKwh": 0.409,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.077
+  },
+  {
+   "hour": "2026-06-03T06:00",
+   "productionKwh": 0.368,
+   "consumptionKwh": 0.884,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.12
+  },
+  {
+   "hour": "2026-06-03T07:00",
+   "productionKwh": 0.812,
+   "consumptionKwh": 0.905,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-03T08:00",
+   "productionKwh": 1.291,
+   "consumptionKwh": 0.781,
+   "exportKwh": 0.51,
+   "priceEurPerKwh": 0.115
+  },
+  {
+   "hour": "2026-06-03T09:00",
+   "productionKwh": 1.644,
+   "consumptionKwh": 0.396,
+   "exportKwh": 1.248,
+   "priceEurPerKwh": 0.104
+  },
+  {
+   "hour": "2026-06-03T10:00",
+   "productionKwh": 2.033,
+   "consumptionKwh": 0.387,
+   "exportKwh": 1.646,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-03T11:00",
+   "productionKwh": 2.403,
+   "consumptionKwh": 0.355,
+   "exportKwh": 2.048,
+   "priceEurPerKwh": 0.043
+  },
+  {
+   "hour": "2026-06-03T12:00",
+   "productionKwh": 2.479,
+   "consumptionKwh": 0.631,
+   "exportKwh": 1.848,
+   "priceEurPerKwh": 0.048
+  },
+  {
+   "hour": "2026-06-03T13:00",
+   "productionKwh": 2.523,
+   "consumptionKwh": 0.632,
+   "exportKwh": 1.891,
+   "priceEurPerKwh": 0.051
+  },
+  {
+   "hour": "2026-06-03T14:00",
+   "productionKwh": 2.152,
+   "consumptionKwh": 0.31,
+   "exportKwh": 1.842,
+   "priceEurPerKwh": 0.048
+  },
+  {
+   "hour": "2026-06-03T15:00",
+   "productionKwh": 1.984,
+   "consumptionKwh": 0.357,
+   "exportKwh": 1.627,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-03T16:00",
+   "productionKwh": 1.698,
+   "consumptionKwh": 0.298,
+   "exportKwh": 1.4,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-03T17:00",
+   "productionKwh": 1.212,
+   "consumptionKwh": 1.344,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-03T18:00",
+   "productionKwh": 0.749,
+   "consumptionKwh": 1.232,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-03T19:00",
+   "productionKwh": 0.366,
+   "consumptionKwh": 1.451,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.169
+  },
+  {
+   "hour": "2026-06-03T20:00",
+   "productionKwh": 0.077,
+   "consumptionKwh": 1.1,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-03T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.265,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.175
+  },
+  {
+   "hour": "2026-06-03T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.317,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.11
+  },
+  {
+   "hour": "2026-06-03T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.37,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.099
+  },
+  {
+   "hour": "2026-06-04T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.37,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-04T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.317,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-04T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.395,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-04T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.389,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.073
+  },
+  {
+   "hour": "2026-06-04T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.321,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.087
+  },
+  {
+   "hour": "2026-06-04T05:00",
+   "productionKwh": 0.093,
+   "consumptionKwh": 0.324,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-04T06:00",
+   "productionKwh": 0.533,
+   "consumptionKwh": 0.819,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.121
+  },
+  {
+   "hour": "2026-06-04T07:00",
+   "productionKwh": 1.115,
+   "consumptionKwh": 0.741,
+   "exportKwh": 0.374,
+   "priceEurPerKwh": 0.125
+  },
+  {
+   "hour": "2026-06-04T08:00",
+   "productionKwh": 1.757,
+   "consumptionKwh": 0.92,
+   "exportKwh": 0.837,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-04T09:00",
+   "productionKwh": 2.232,
+   "consumptionKwh": 0.399,
+   "exportKwh": 1.833,
+   "priceEurPerKwh": 0.115
+  },
+  {
+   "hour": "2026-06-04T10:00",
+   "productionKwh": 2.559,
+   "consumptionKwh": 0.316,
+   "exportKwh": 2.243,
+   "priceEurPerKwh": 0.054
+  },
+  {
+   "hour": "2026-06-04T11:00",
+   "productionKwh": 3.243,
+   "consumptionKwh": 0.393,
+   "exportKwh": 2.85,
+   "priceEurPerKwh": 0.037
+  },
+  {
+   "hour": "2026-06-04T12:00",
+   "productionKwh": 3.39,
+   "consumptionKwh": 0.587,
+   "exportKwh": 2.803,
+   "priceEurPerKwh": 0.018
+  },
+  {
+   "hour": "2026-06-04T13:00",
+   "productionKwh": 3.312,
+   "consumptionKwh": 0.58,
+   "exportKwh": 2.732,
+   "priceEurPerKwh": 0.017
+  },
+  {
+   "hour": "2026-06-04T14:00",
+   "productionKwh": 3.153,
+   "consumptionKwh": 0.363,
+   "exportKwh": 2.79,
+   "priceEurPerKwh": 0.035
+  },
+  {
+   "hour": "2026-06-04T15:00",
+   "productionKwh": 2.829,
+   "consumptionKwh": 0.406,
+   "exportKwh": 2.423,
+   "priceEurPerKwh": 0.044
+  },
+  {
+   "hour": "2026-06-04T16:00",
+   "productionKwh": 2.121,
+   "consumptionKwh": 0.303,
+   "exportKwh": 1.818,
+   "priceEurPerKwh": 0.069
+  },
+  {
+   "hour": "2026-06-04T17:00",
+   "productionKwh": 1.643,
+   "consumptionKwh": 1.075,
+   "exportKwh": 0.568,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-04T18:00",
+   "productionKwh": 0.989,
+   "consumptionKwh": 1.205,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-04T19:00",
+   "productionKwh": 0.521,
+   "consumptionKwh": 1.15,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-04T20:00",
+   "productionKwh": 0.101,
+   "consumptionKwh": 1.416,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-04T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.291,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-04T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.411,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.108
+  },
+  {
+   "hour": "2026-06-04T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.352,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.098
+  },
+  {
+   "hour": "2026-06-05T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.306,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.075
+  },
+  {
+   "hour": "2026-06-05T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.38,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-05T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.316,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-05T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.315,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-05T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.324,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-05T05:00",
+   "productionKwh": 0.157,
+   "consumptionKwh": 0.357,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-05T06:00",
+   "productionKwh": 0.853,
+   "consumptionKwh": 0.771,
+   "exportKwh": 0.082,
+   "priceEurPerKwh": 0.119
+  },
+  {
+   "hour": "2026-06-05T07:00",
+   "productionKwh": 1.683,
+   "consumptionKwh": 0.823,
+   "exportKwh": 0.86,
+   "priceEurPerKwh": 0.114
+  },
+  {
+   "hour": "2026-06-05T08:00",
+   "productionKwh": 2.548,
+   "consumptionKwh": 0.937,
+   "exportKwh": 1.611,
+   "priceEurPerKwh": 0.11
+  },
+  {
+   "hour": "2026-06-05T09:00",
+   "productionKwh": 3.555,
+   "consumptionKwh": 0.351,
+   "exportKwh": 3.204,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-05T10:00",
+   "productionKwh": 4.185,
+   "consumptionKwh": 0.374,
+   "exportKwh": 3.811,
+   "priceEurPerKwh": 0.032
+  },
+  {
+   "hour": "2026-06-05T11:00",
+   "productionKwh": 4.53,
+   "consumptionKwh": 0.418,
+   "exportKwh": 4.112,
+   "priceEurPerKwh": 0.009
+  },
+  {
+   "hour": "2026-06-05T12:00",
+   "productionKwh": 5.523,
+   "consumptionKwh": 0.576,
+   "exportKwh": 4.947,
+   "priceEurPerKwh": -0.017
+  },
+  {
+   "hour": "2026-06-05T13:00",
+   "productionKwh": 4.785,
+   "consumptionKwh": 0.73,
+   "exportKwh": 4.055,
+   "priceEurPerKwh": -0.017
+  },
+  {
+   "hour": "2026-06-05T14:00",
+   "productionKwh": 4.579,
+   "consumptionKwh": 0.349,
+   "exportKwh": 4.23,
+   "priceEurPerKwh": 0.011
+  },
+  {
+   "hour": "2026-06-05T15:00",
+   "productionKwh": 4.507,
+   "consumptionKwh": 0.329,
+   "exportKwh": 4.178,
+   "priceEurPerKwh": 0.025
+  },
+  {
+   "hour": "2026-06-05T16:00",
+   "productionKwh": 3.753,
+   "consumptionKwh": 0.367,
+   "exportKwh": 3.386,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-05T17:00",
+   "productionKwh": 2.455,
+   "consumptionKwh": 1.088,
+   "exportKwh": 1.367,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-05T18:00",
+   "productionKwh": 1.66,
+   "consumptionKwh": 1.094,
+   "exportKwh": 0.566,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-05T19:00",
+   "productionKwh": 0.828,
+   "consumptionKwh": 1.413,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-05T20:00",
+   "productionKwh": 0.168,
+   "consumptionKwh": 1.092,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-05T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.211,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.171
+  },
+  {
+   "hour": "2026-06-05T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.33,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.093
+  },
+  {
+   "hour": "2026-06-05T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.327,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.092
+  },
+  {
+   "hour": "2026-06-06T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.32,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-06T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.363,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-06T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.38,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.075
+  },
+  {
+   "hour": "2026-06-06T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.419,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-06T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.359,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-06T05:00",
+   "productionKwh": 0.101,
+   "consumptionKwh": 0.328,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-06T06:00",
+   "productionKwh": 0.525,
+   "consumptionKwh": 0.916,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.123
+  },
+  {
+   "hour": "2026-06-06T07:00",
+   "productionKwh": 1.068,
+   "consumptionKwh": 0.987,
+   "exportKwh": 0.081,
+   "priceEurPerKwh": 0.129
+  },
+  {
+   "hour": "2026-06-06T08:00",
+   "productionKwh": 1.606,
+   "consumptionKwh": 0.787,
+   "exportKwh": 0.819,
+   "priceEurPerKwh": 0.115
+  },
+  {
+   "hour": "2026-06-06T09:00",
+   "productionKwh": 2.123,
+   "consumptionKwh": 0.406,
+   "exportKwh": 1.717,
+   "priceEurPerKwh": 0.107
+  },
+  {
+   "hour": "2026-06-06T10:00",
+   "productionKwh": 2.563,
+   "consumptionKwh": 0.419,
+   "exportKwh": 2.144,
+   "priceEurPerKwh": 0.05
+  },
+  {
+   "hour": "2026-06-06T11:00",
+   "productionKwh": 3.226,
+   "consumptionKwh": 0.299,
+   "exportKwh": 2.927,
+   "priceEurPerKwh": 0.018
+  },
+  {
+   "hour": "2026-06-06T12:00",
+   "productionKwh": 3.442,
+   "consumptionKwh": 0.951,
+   "exportKwh": 2.491,
+   "priceEurPerKwh": -0.007
+  },
+  {
+   "hour": "2026-06-06T13:00",
+   "productionKwh": 3.335,
+   "consumptionKwh": 0.934,
+   "exportKwh": 2.401,
+   "priceEurPerKwh": 0.002
+  },
+  {
+   "hour": "2026-06-06T14:00",
+   "productionKwh": 3.289,
+   "consumptionKwh": 0.371,
+   "exportKwh": 2.918,
+   "priceEurPerKwh": 0.019
+  },
+  {
+   "hour": "2026-06-06T15:00",
+   "productionKwh": 2.523,
+   "consumptionKwh": 0.32,
+   "exportKwh": 2.203,
+   "priceEurPerKwh": 0.035
+  },
+  {
+   "hour": "2026-06-06T16:00",
+   "productionKwh": 2.056,
+   "consumptionKwh": 0.342,
+   "exportKwh": 1.714,
+   "priceEurPerKwh": 0.069
+  },
+  {
+   "hour": "2026-06-06T17:00",
+   "productionKwh": 1.779,
+   "consumptionKwh": 1.204,
+   "exportKwh": 0.575,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-06T18:00",
+   "productionKwh": 1.123,
+   "consumptionKwh": 1.158,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.164
+  },
+  {
+   "hour": "2026-06-06T19:00",
+   "productionKwh": 0.499,
+   "consumptionKwh": 1.099,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-06T20:00",
+   "productionKwh": 0.103,
+   "consumptionKwh": 1.171,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-06T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.42,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-06T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.346,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-06T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.308,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.109
+  },
+  {
+   "hour": "2026-06-07T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.385,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-07T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.337,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-07T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.386,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-07T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.4,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-07T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.387,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-07T05:00",
+   "productionKwh": 0.095,
+   "consumptionKwh": 0.362,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-07T06:00",
+   "productionKwh": 0.539,
+   "consumptionKwh": 0.962,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.127
+  },
+  {
+   "hour": "2026-06-07T07:00",
+   "productionKwh": 1.074,
+   "consumptionKwh": 0.988,
+   "exportKwh": 0.086,
+   "priceEurPerKwh": 0.124
+  },
+  {
+   "hour": "2026-06-07T08:00",
+   "productionKwh": 1.705,
+   "consumptionKwh": 0.791,
+   "exportKwh": 0.914,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-07T09:00",
+   "productionKwh": 2.101,
+   "consumptionKwh": 0.342,
+   "exportKwh": 1.759,
+   "priceEurPerKwh": 0.095
+  },
+  {
+   "hour": "2026-06-07T10:00",
+   "productionKwh": 2.853,
+   "consumptionKwh": 0.366,
+   "exportKwh": 2.487,
+   "priceEurPerKwh": 0.043
+  },
+  {
+   "hour": "2026-06-07T11:00",
+   "productionKwh": 3.126,
+   "consumptionKwh": 0.381,
+   "exportKwh": 2.745,
+   "priceEurPerKwh": 0.015
+  },
+  {
+   "hour": "2026-06-07T12:00",
+   "productionKwh": 3.004,
+   "consumptionKwh": 1.073,
+   "exportKwh": 1.931,
+   "priceEurPerKwh": 0.007
+  },
+  {
+   "hour": "2026-06-07T13:00",
+   "productionKwh": 3.254,
+   "consumptionKwh": 0.985,
+   "exportKwh": 2.269,
+   "priceEurPerKwh": 0.005
+  },
+  {
+   "hour": "2026-06-07T14:00",
+   "productionKwh": 2.862,
+   "consumptionKwh": 0.388,
+   "exportKwh": 2.474,
+   "priceEurPerKwh": 0.01
+  },
+  {
+   "hour": "2026-06-07T15:00",
+   "productionKwh": 2.536,
+   "consumptionKwh": 0.33,
+   "exportKwh": 2.206,
+   "priceEurPerKwh": 0.045
+  },
+  {
+   "hour": "2026-06-07T16:00",
+   "productionKwh": 2.126,
+   "consumptionKwh": 0.388,
+   "exportKwh": 1.738,
+   "priceEurPerKwh": 0.082
+  },
+  {
+   "hour": "2026-06-07T17:00",
+   "productionKwh": 1.654,
+   "consumptionKwh": 1.23,
+   "exportKwh": 0.424,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-07T18:00",
+   "productionKwh": 1.09,
+   "consumptionKwh": 1.398,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-07T19:00",
+   "productionKwh": 0.524,
+   "consumptionKwh": 1.096,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-07T20:00",
+   "productionKwh": 0.097,
+   "consumptionKwh": 1.388,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-07T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.068,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-07T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.38,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.104
+  },
+  {
+   "hour": "2026-06-07T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.333,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.1
+  },
+  {
+   "hour": "2026-06-08T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.391,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-08T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.336,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-08T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.333,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-08T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.419,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-08T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.41,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-08T05:00",
+   "productionKwh": 0.157,
+   "consumptionKwh": 0.309,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-08T06:00",
+   "productionKwh": 0.823,
+   "consumptionKwh": 0.829,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.122
+  },
+  {
+   "hour": "2026-06-08T07:00",
+   "productionKwh": 1.803,
+   "consumptionKwh": 0.806,
+   "exportKwh": 0.997,
+   "priceEurPerKwh": 0.112
+  },
+  {
+   "hour": "2026-06-08T08:00",
+   "productionKwh": 2.702,
+   "consumptionKwh": 0.871,
+   "exportKwh": 1.831,
+   "priceEurPerKwh": 0.128
+  },
+  {
+   "hour": "2026-06-08T09:00",
+   "productionKwh": 3.65,
+   "consumptionKwh": 0.317,
+   "exportKwh": 3.333,
+   "priceEurPerKwh": 0.108
+  },
+  {
+   "hour": "2026-06-08T10:00",
+   "productionKwh": 4.648,
+   "consumptionKwh": 0.347,
+   "exportKwh": 4.301,
+   "priceEurPerKwh": 0.033
+  },
+  {
+   "hour": "2026-06-08T11:00",
+   "productionKwh": 5.045,
+   "consumptionKwh": 0.344,
+   "exportKwh": 4.701,
+   "priceEurPerKwh": -0.009
+  },
+  {
+   "hour": "2026-06-08T12:00",
+   "productionKwh": 5.28,
+   "consumptionKwh": 0.626,
+   "exportKwh": 4.654,
+   "priceEurPerKwh": -0.021
+  },
+  {
+   "hour": "2026-06-08T13:00",
+   "productionKwh": 5.336,
+   "consumptionKwh": 0.766,
+   "exportKwh": 4.57,
+   "priceEurPerKwh": -0.024
+  },
+  {
+   "hour": "2026-06-08T14:00",
+   "productionKwh": 4.727,
+   "consumptionKwh": 0.388,
+   "exportKwh": 4.339,
+   "priceEurPerKwh": -0.006
+  },
+  {
+   "hour": "2026-06-08T15:00",
+   "productionKwh": 4.219,
+   "consumptionKwh": 0.345,
+   "exportKwh": 3.874,
+   "priceEurPerKwh": 0.036
+  },
+  {
+   "hour": "2026-06-08T16:00",
+   "productionKwh": 3.469,
+   "consumptionKwh": 0.411,
+   "exportKwh": 3.058,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-08T17:00",
+   "productionKwh": 2.909,
+   "consumptionKwh": 1.185,
+   "exportKwh": 1.724,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-08T18:00",
+   "productionKwh": 1.811,
+   "consumptionKwh": 1.34,
+   "exportKwh": 0.471,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-08T19:00",
+   "productionKwh": 0.916,
+   "consumptionKwh": 1.253,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-08T20:00",
+   "productionKwh": 0.175,
+   "consumptionKwh": 1.406,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.169
+  },
+  {
+   "hour": "2026-06-08T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.396,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.168
+  },
+  {
+   "hour": "2026-06-08T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.365,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.094
+  },
+  {
+   "hour": "2026-06-08T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.412,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.098
+  },
+  {
+   "hour": "2026-06-09T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.333,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-09T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.313,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-09T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.334,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-09T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.329,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-09T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.366,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.078
+  },
+  {
+   "hour": "2026-06-09T05:00",
+   "productionKwh": 0.095,
+   "consumptionKwh": 0.317,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-09T06:00",
+   "productionKwh": 0.544,
+   "consumptionKwh": 0.87,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.114
+  },
+  {
+   "hour": "2026-06-09T07:00",
+   "productionKwh": 1.127,
+   "consumptionKwh": 1.019,
+   "exportKwh": 0.108,
+   "priceEurPerKwh": 0.119
+  },
+  {
+   "hour": "2026-06-09T08:00",
+   "productionKwh": 1.564,
+   "consumptionKwh": 0.78,
+   "exportKwh": 0.784,
+   "priceEurPerKwh": 0.112
+  },
+  {
+   "hour": "2026-06-09T09:00",
+   "productionKwh": 2.172,
+   "consumptionKwh": 0.309,
+   "exportKwh": 1.863,
+   "priceEurPerKwh": 0.102
+  },
+  {
+   "hour": "2026-06-09T10:00",
+   "productionKwh": 2.612,
+   "consumptionKwh": 0.367,
+   "exportKwh": 2.245,
+   "priceEurPerKwh": 0.061
+  },
+  {
+   "hour": "2026-06-09T11:00",
+   "productionKwh": 3.184,
+   "consumptionKwh": 0.348,
+   "exportKwh": 2.836,
+   "priceEurPerKwh": 0.033
+  },
+  {
+   "hour": "2026-06-09T12:00",
+   "productionKwh": 3.264,
+   "consumptionKwh": 0.638,
+   "exportKwh": 2.626,
+   "priceEurPerKwh": 0.022
+  },
+  {
+   "hour": "2026-06-09T13:00",
+   "productionKwh": 3.033,
+   "consumptionKwh": 0.616,
+   "exportKwh": 2.417,
+   "priceEurPerKwh": 0.035
+  },
+  {
+   "hour": "2026-06-09T14:00",
+   "productionKwh": 2.89,
+   "consumptionKwh": 0.359,
+   "exportKwh": 2.531,
+   "priceEurPerKwh": 0.038
+  },
+  {
+   "hour": "2026-06-09T15:00",
+   "productionKwh": 2.865,
+   "consumptionKwh": 0.324,
+   "exportKwh": 2.541,
+   "priceEurPerKwh": 0.049
+  },
+  {
+   "hour": "2026-06-09T16:00",
+   "productionKwh": 2.14,
+   "consumptionKwh": 0.346,
+   "exportKwh": 1.794,
+   "priceEurPerKwh": 0.076
+  },
+  {
+   "hour": "2026-06-09T17:00",
+   "productionKwh": 1.771,
+   "consumptionKwh": 1.434,
+   "exportKwh": 0.337,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-09T18:00",
+   "productionKwh": 0.982,
+   "consumptionKwh": 1.077,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-09T19:00",
+   "productionKwh": 0.544,
+   "consumptionKwh": 1.27,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-09T20:00",
+   "productionKwh": 0.093,
+   "consumptionKwh": 1.234,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-09T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.437,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-09T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.311,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.093
+  },
+  {
+   "hour": "2026-06-09T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.381,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.109
+  },
+  {
+   "hour": "2026-06-10T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.393,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.07
+  },
+  {
+   "hour": "2026-06-10T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.367,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-10T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.415,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-10T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.351,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-10T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.334,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-10T05:00",
+   "productionKwh": 0.16,
+   "consumptionKwh": 0.329,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-10T06:00",
+   "productionKwh": 0.788,
+   "consumptionKwh": 0.882,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.13
+  },
+  {
+   "hour": "2026-06-10T07:00",
+   "productionKwh": 1.707,
+   "consumptionKwh": 0.817,
+   "exportKwh": 0.89,
+   "priceEurPerKwh": 0.127
+  },
+  {
+   "hour": "2026-06-10T08:00",
+   "productionKwh": 2.65,
+   "consumptionKwh": 0.879,
+   "exportKwh": 1.771,
+   "priceEurPerKwh": 0.121
+  },
+  {
+   "hour": "2026-06-10T09:00",
+   "productionKwh": 3.442,
+   "consumptionKwh": 0.348,
+   "exportKwh": 3.094,
+   "priceEurPerKwh": 0.102
+  },
+  {
+   "hour": "2026-06-10T10:00",
+   "productionKwh": 4.213,
+   "consumptionKwh": 0.321,
+   "exportKwh": 3.892,
+   "priceEurPerKwh": 0.037
+  },
+  {
+   "hour": "2026-06-10T11:00",
+   "productionKwh": 5.227,
+   "consumptionKwh": 0.307,
+   "exportKwh": 4.92,
+   "priceEurPerKwh": -0.007
+  },
+  {
+   "hour": "2026-06-10T12:00",
+   "productionKwh": 5.357,
+   "consumptionKwh": 0.637,
+   "exportKwh": 4.72,
+   "priceEurPerKwh": -0.018
+  },
+  {
+   "hour": "2026-06-10T13:00",
+   "productionKwh": 5.584,
+   "consumptionKwh": 0.716,
+   "exportKwh": 4.868,
+   "priceEurPerKwh": -0.021
+  },
+  {
+   "hour": "2026-06-10T14:00",
+   "productionKwh": 5.03,
+   "consumptionKwh": 0.298,
+   "exportKwh": 4.732,
+   "priceEurPerKwh": -0.006
+  },
+  {
+   "hour": "2026-06-10T15:00",
+   "productionKwh": 4.762,
+   "consumptionKwh": 0.306,
+   "exportKwh": 4.456,
+   "priceEurPerKwh": 0.029
+  },
+  {
+   "hour": "2026-06-10T16:00",
+   "productionKwh": 3.54,
+   "consumptionKwh": 0.391,
+   "exportKwh": 3.149,
+   "priceEurPerKwh": 0.062
+  },
+  {
+   "hour": "2026-06-10T17:00",
+   "productionKwh": 2.744,
+   "consumptionKwh": 1.178,
+   "exportKwh": 1.566,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-10T18:00",
+   "productionKwh": 1.661,
+   "consumptionKwh": 1.335,
+   "exportKwh": 0.326,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-10T19:00",
+   "productionKwh": 0.906,
+   "consumptionKwh": 1.275,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-10T20:00",
+   "productionKwh": 0.156,
+   "consumptionKwh": 1.323,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-10T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.073,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-10T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.384,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.094
+  },
+  {
+   "hour": "2026-06-10T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.385,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-11T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.412,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.077
+  },
+  {
+   "hour": "2026-06-11T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.412,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-11T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.379,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.078
+  },
+  {
+   "hour": "2026-06-11T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.338,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.073
+  },
+  {
+   "hour": "2026-06-11T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.332,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.077
+  },
+  {
+   "hour": "2026-06-11T05:00",
+   "productionKwh": 0.081,
+   "consumptionKwh": 0.313,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-11T06:00",
+   "productionKwh": 0.367,
+   "consumptionKwh": 0.829,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-11T07:00",
+   "productionKwh": 0.835,
+   "consumptionKwh": 0.851,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-11T08:00",
+   "productionKwh": 1.236,
+   "consumptionKwh": 0.833,
+   "exportKwh": 0.403,
+   "priceEurPerKwh": 0.128
+  },
+  {
+   "hour": "2026-06-11T09:00",
+   "productionKwh": 1.591,
+   "consumptionKwh": 0.342,
+   "exportKwh": 1.249,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-11T10:00",
+   "productionKwh": 1.888,
+   "consumptionKwh": 0.348,
+   "exportKwh": 1.54,
+   "priceEurPerKwh": 0.069
+  },
+  {
+   "hour": "2026-06-11T11:00",
+   "productionKwh": 2.394,
+   "consumptionKwh": 0.302,
+   "exportKwh": 2.092,
+   "priceEurPerKwh": 0.04
+  },
+  {
+   "hour": "2026-06-11T12:00",
+   "productionKwh": 2.275,
+   "consumptionKwh": 0.762,
+   "exportKwh": 1.513,
+   "priceEurPerKwh": 0.037
+  },
+  {
+   "hour": "2026-06-11T13:00",
+   "productionKwh": 2.532,
+   "consumptionKwh": 0.757,
+   "exportKwh": 1.775,
+   "priceEurPerKwh": 0.038
+  },
+  {
+   "hour": "2026-06-11T14:00",
+   "productionKwh": 2.219,
+   "consumptionKwh": 0.415,
+   "exportKwh": 1.804,
+   "priceEurPerKwh": 0.051
+  },
+  {
+   "hour": "2026-06-11T15:00",
+   "productionKwh": 1.96,
+   "consumptionKwh": 0.385,
+   "exportKwh": 1.575,
+   "priceEurPerKwh": 0.059
+  },
+  {
+   "hour": "2026-06-11T16:00",
+   "productionKwh": 1.612,
+   "consumptionKwh": 0.298,
+   "exportKwh": 1.314,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-11T17:00",
+   "productionKwh": 1.321,
+   "consumptionKwh": 1.34,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-11T18:00",
+   "productionKwh": 0.737,
+   "consumptionKwh": 1.165,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-11T19:00",
+   "productionKwh": 0.411,
+   "consumptionKwh": 1.48,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.168
+  },
+  {
+   "hour": "2026-06-11T20:00",
+   "productionKwh": 0.073,
+   "consumptionKwh": 1.251,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-11T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.143,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-11T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.398,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.105
+  },
+  {
+   "hour": "2026-06-11T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.338,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-12T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.37,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-12T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.317,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.078
+  },
+  {
+   "hour": "2026-06-12T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.357,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-12T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.35,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-12T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.374,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-12T05:00",
+   "productionKwh": 0.149,
+   "consumptionKwh": 0.419,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-12T06:00",
+   "productionKwh": 0.73,
+   "consumptionKwh": 0.762,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.119
+  },
+  {
+   "hour": "2026-06-12T07:00",
+   "productionKwh": 1.686,
+   "consumptionKwh": 0.792,
+   "exportKwh": 0.894,
+   "priceEurPerKwh": 0.121
+  },
+  {
+   "hour": "2026-06-12T08:00",
+   "productionKwh": 2.588,
+   "consumptionKwh": 0.948,
+   "exportKwh": 1.64,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-12T09:00",
+   "productionKwh": 3.234,
+   "consumptionKwh": 0.332,
+   "exportKwh": 2.902,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-12T10:00",
+   "productionKwh": 3.916,
+   "consumptionKwh": 0.329,
+   "exportKwh": 3.587,
+   "priceEurPerKwh": 0.034
+  },
+  {
+   "hour": "2026-06-12T11:00",
+   "productionKwh": 4.378,
+   "consumptionKwh": 0.326,
+   "exportKwh": 4.052,
+   "priceEurPerKwh": 0.003
+  },
+  {
+   "hour": "2026-06-12T12:00",
+   "productionKwh": 5.184,
+   "consumptionKwh": 0.595,
+   "exportKwh": 4.589,
+   "priceEurPerKwh": -0.016
+  },
+  {
+   "hour": "2026-06-12T13:00",
+   "productionKwh": 4.692,
+   "consumptionKwh": 0.608,
+   "exportKwh": 4.084,
+   "priceEurPerKwh": -0.007
+  },
+  {
+   "hour": "2026-06-12T14:00",
+   "productionKwh": 4.706,
+   "consumptionKwh": 0.31,
+   "exportKwh": 4.396,
+   "priceEurPerKwh": 0.007
+  },
+  {
+   "hour": "2026-06-12T15:00",
+   "productionKwh": 3.78,
+   "consumptionKwh": 0.298,
+   "exportKwh": 3.482,
+   "priceEurPerKwh": 0.043
+  },
+  {
+   "hour": "2026-06-12T16:00",
+   "productionKwh": 3.202,
+   "consumptionKwh": 0.352,
+   "exportKwh": 2.85,
+   "priceEurPerKwh": 0.068
+  },
+  {
+   "hour": "2026-06-12T17:00",
+   "productionKwh": 2.627,
+   "consumptionKwh": 1.164,
+   "exportKwh": 1.463,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-12T18:00",
+   "productionKwh": 1.615,
+   "consumptionKwh": 1.425,
+   "exportKwh": 0.19,
+   "priceEurPerKwh": 0.164
+  },
+  {
+   "hour": "2026-06-12T19:00",
+   "productionKwh": 0.718,
+   "consumptionKwh": 1.287,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.164
+  },
+  {
+   "hour": "2026-06-12T20:00",
+   "productionKwh": 0.153,
+   "consumptionKwh": 1.402,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.173
+  },
+  {
+   "hour": "2026-06-12T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.341,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-12T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.302,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.097
+  },
+  {
+   "hour": "2026-06-12T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.42,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.091
+  },
+  {
+   "hour": "2026-06-13T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.398,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.078
+  },
+  {
+   "hour": "2026-06-13T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.374,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-13T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.358,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-13T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.395,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-13T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.363,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-13T05:00",
+   "productionKwh": 0.124,
+   "consumptionKwh": 0.331,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-13T06:00",
+   "productionKwh": 0.657,
+   "consumptionKwh": 0.847,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-13T07:00",
+   "productionKwh": 1.375,
+   "consumptionKwh": 0.985,
+   "exportKwh": 0.39,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-13T08:00",
+   "productionKwh": 1.916,
+   "consumptionKwh": 0.951,
+   "exportKwh": 0.965,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-13T09:00",
+   "productionKwh": 2.845,
+   "consumptionKwh": 0.345,
+   "exportKwh": 2.5,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-13T10:00",
+   "productionKwh": 3.622,
+   "consumptionKwh": 0.351,
+   "exportKwh": 3.271,
+   "priceEurPerKwh": 0.021
+  },
+  {
+   "hour": "2026-06-13T11:00",
+   "productionKwh": 3.605,
+   "consumptionKwh": 0.309,
+   "exportKwh": 3.296,
+   "priceEurPerKwh": -0.002
+  },
+  {
+   "hour": "2026-06-13T12:00",
+   "productionKwh": 3.981,
+   "consumptionKwh": 1.065,
+   "exportKwh": 2.916,
+   "priceEurPerKwh": -0.028
+  },
+  {
+   "hour": "2026-06-13T13:00",
+   "productionKwh": 3.785,
+   "consumptionKwh": 0.855,
+   "exportKwh": 2.93,
+   "priceEurPerKwh": -0.014
+  },
+  {
+   "hour": "2026-06-13T14:00",
+   "productionKwh": 3.772,
+   "consumptionKwh": 0.368,
+   "exportKwh": 3.404,
+   "priceEurPerKwh": 0.005
+  },
+  {
+   "hour": "2026-06-13T15:00",
+   "productionKwh": 3.515,
+   "consumptionKwh": 0.319,
+   "exportKwh": 3.196,
+   "priceEurPerKwh": 0.024
+  },
+  {
+   "hour": "2026-06-13T16:00",
+   "productionKwh": 2.638,
+   "consumptionKwh": 0.319,
+   "exportKwh": 2.319,
+   "priceEurPerKwh": 0.059
+  },
+  {
+   "hour": "2026-06-13T17:00",
+   "productionKwh": 2.032,
+   "consumptionKwh": 1.392,
+   "exportKwh": 0.64,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-13T18:00",
+   "productionKwh": 1.387,
+   "consumptionKwh": 1.194,
+   "exportKwh": 0.193,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-13T19:00",
+   "productionKwh": 0.595,
+   "consumptionKwh": 1.462,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-13T20:00",
+   "productionKwh": 0.128,
+   "consumptionKwh": 1.341,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-13T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.364,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-13T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.402,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.102
+  },
+  {
+   "hour": "2026-06-13T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.322,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.099
+  },
+  {
+   "hour": "2026-06-14T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.412,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.073
+  },
+  {
+   "hour": "2026-06-14T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.316,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-14T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.321,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-14T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.38,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-14T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.345,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-14T05:00",
+   "productionKwh": 0.132,
+   "consumptionKwh": 0.393,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-14T06:00",
+   "productionKwh": 0.622,
+   "consumptionKwh": 0.797,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-14T07:00",
+   "productionKwh": 1.298,
+   "consumptionKwh": 0.872,
+   "exportKwh": 0.426,
+   "priceEurPerKwh": 0.114
+  },
+  {
+   "hour": "2026-06-14T08:00",
+   "productionKwh": 1.911,
+   "consumptionKwh": 1.016,
+   "exportKwh": 0.895,
+   "priceEurPerKwh": 0.119
+  },
+  {
+   "hour": "2026-06-14T09:00",
+   "productionKwh": 2.76,
+   "consumptionKwh": 0.373,
+   "exportKwh": 2.387,
+   "priceEurPerKwh": 0.104
+  },
+  {
+   "hour": "2026-06-14T10:00",
+   "productionKwh": 3.567,
+   "consumptionKwh": 0.397,
+   "exportKwh": 3.17,
+   "priceEurPerKwh": 0.026
+  },
+  {
+   "hour": "2026-06-14T11:00",
+   "productionKwh": 3.578,
+   "consumptionKwh": 0.341,
+   "exportKwh": 3.237,
+   "priceEurPerKwh": -0.006
+  },
+  {
+   "hour": "2026-06-14T12:00",
+   "productionKwh": 4.255,
+   "consumptionKwh": 0.975,
+   "exportKwh": 3.28,
+   "priceEurPerKwh": -0.017
+  },
+  {
+   "hour": "2026-06-14T13:00",
+   "productionKwh": 3.778,
+   "consumptionKwh": 0.851,
+   "exportKwh": 2.927,
+   "priceEurPerKwh": -0.012
+  },
+  {
+   "hour": "2026-06-14T14:00",
+   "productionKwh": 3.724,
+   "consumptionKwh": 0.386,
+   "exportKwh": 3.338,
+   "priceEurPerKwh": -0.012
+  },
+  {
+   "hour": "2026-06-14T15:00",
+   "productionKwh": 3.523,
+   "consumptionKwh": 0.407,
+   "exportKwh": 3.116,
+   "priceEurPerKwh": 0.031
+  },
+  {
+   "hour": "2026-06-14T16:00",
+   "productionKwh": 2.905,
+   "consumptionKwh": 0.301,
+   "exportKwh": 2.604,
+   "priceEurPerKwh": 0.059
+  },
+  {
+   "hour": "2026-06-14T17:00",
+   "productionKwh": 2.105,
+   "consumptionKwh": 1.365,
+   "exportKwh": 0.74,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-14T18:00",
+   "productionKwh": 1.25,
+   "consumptionKwh": 1.45,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-14T19:00",
+   "productionKwh": 0.671,
+   "consumptionKwh": 1.41,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-14T20:00",
+   "productionKwh": 0.13,
+   "consumptionKwh": 1.159,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-14T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.173,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-14T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.408,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.099
+  },
+  {
+   "hour": "2026-06-14T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.416,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.1
+  },
+  {
+   "hour": "2026-06-15T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.327,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.077
+  },
+  {
+   "hour": "2026-06-15T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.347,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-15T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.338,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.078
+  },
+  {
+   "hour": "2026-06-15T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.33,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-15T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.403,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-15T05:00",
+   "productionKwh": 0.141,
+   "consumptionKwh": 0.361,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-15T06:00",
+   "productionKwh": 0.77,
+   "consumptionKwh": 0.797,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.121
+  },
+  {
+   "hour": "2026-06-15T07:00",
+   "productionKwh": 1.584,
+   "consumptionKwh": 0.942,
+   "exportKwh": 0.642,
+   "priceEurPerKwh": 0.117
+  },
+  {
+   "hour": "2026-06-15T08:00",
+   "productionKwh": 2.3,
+   "consumptionKwh": 0.832,
+   "exportKwh": 1.468,
+   "priceEurPerKwh": 0.113
+  },
+  {
+   "hour": "2026-06-15T09:00",
+   "productionKwh": 3.072,
+   "consumptionKwh": 0.307,
+   "exportKwh": 2.765,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-15T10:00",
+   "productionKwh": 3.912,
+   "consumptionKwh": 0.415,
+   "exportKwh": 3.497,
+   "priceEurPerKwh": 0.034
+  },
+  {
+   "hour": "2026-06-15T11:00",
+   "productionKwh": 4.355,
+   "consumptionKwh": 0.335,
+   "exportKwh": 4.02,
+   "priceEurPerKwh": 0.022
+  },
+  {
+   "hour": "2026-06-15T12:00",
+   "productionKwh": 4.87,
+   "consumptionKwh": 0.764,
+   "exportKwh": 4.106,
+   "priceEurPerKwh": 0.006
+  },
+  {
+   "hour": "2026-06-15T13:00",
+   "productionKwh": 4.773,
+   "consumptionKwh": 0.722,
+   "exportKwh": 4.051,
+   "priceEurPerKwh": -0.007
+  },
+  {
+   "hour": "2026-06-15T14:00",
+   "productionKwh": 4.205,
+   "consumptionKwh": 0.374,
+   "exportKwh": 3.831,
+   "priceEurPerKwh": 0.011
+  },
+  {
+   "hour": "2026-06-15T15:00",
+   "productionKwh": 3.763,
+   "consumptionKwh": 0.303,
+   "exportKwh": 3.46,
+   "priceEurPerKwh": 0.038
+  },
+  {
+   "hour": "2026-06-15T16:00",
+   "productionKwh": 3.209,
+   "consumptionKwh": 0.303,
+   "exportKwh": 2.906,
+   "priceEurPerKwh": 0.063
+  },
+  {
+   "hour": "2026-06-15T17:00",
+   "productionKwh": 2.369,
+   "consumptionKwh": 1.195,
+   "exportKwh": 1.174,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-15T18:00",
+   "productionKwh": 1.51,
+   "consumptionKwh": 1.243,
+   "exportKwh": 0.267,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-15T19:00",
+   "productionKwh": 0.685,
+   "consumptionKwh": 1.223,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-15T20:00",
+   "productionKwh": 0.135,
+   "consumptionKwh": 1.069,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-15T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.26,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-15T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.379,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.095
+  },
+  {
+   "hour": "2026-06-15T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.416,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.091
+  },
+  {
+   "hour": "2026-06-16T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.368,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.082
+  },
+  {
+   "hour": "2026-06-16T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.358,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.073
+  },
+  {
+   "hour": "2026-06-16T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.305,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-16T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.317,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-16T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.373,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-16T05:00",
+   "productionKwh": 0.144,
+   "consumptionKwh": 0.348,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-16T06:00",
+   "productionKwh": 0.785,
+   "consumptionKwh": 0.915,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-16T07:00",
+   "productionKwh": 1.618,
+   "consumptionKwh": 0.874,
+   "exportKwh": 0.744,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-16T08:00",
+   "productionKwh": 2.531,
+   "consumptionKwh": 1.018,
+   "exportKwh": 1.513,
+   "priceEurPerKwh": 0.124
+  },
+  {
+   "hour": "2026-06-16T09:00",
+   "productionKwh": 3.328,
+   "consumptionKwh": 0.363,
+   "exportKwh": 2.965,
+   "priceEurPerKwh": 0.098
+  },
+  {
+   "hour": "2026-06-16T10:00",
+   "productionKwh": 4.03,
+   "consumptionKwh": 0.409,
+   "exportKwh": 3.621,
+   "priceEurPerKwh": 0.027
+  },
+  {
+   "hour": "2026-06-16T11:00",
+   "productionKwh": 4.71,
+   "consumptionKwh": 0.319,
+   "exportKwh": 4.391,
+   "priceEurPerKwh": 0.018
+  },
+  {
+   "hour": "2026-06-16T12:00",
+   "productionKwh": 4.699,
+   "consumptionKwh": 0.699,
+   "exportKwh": 4.0,
+   "priceEurPerKwh": -0.015
+  },
+  {
+   "hour": "2026-06-16T13:00",
+   "productionKwh": 5.172,
+   "consumptionKwh": 0.763,
+   "exportKwh": 4.409,
+   "priceEurPerKwh": 0.002
+  },
+  {
+   "hour": "2026-06-16T14:00",
+   "productionKwh": 4.433,
+   "consumptionKwh": 0.304,
+   "exportKwh": 4.129,
+   "priceEurPerKwh": 0.01
+  },
+  {
+   "hour": "2026-06-16T15:00",
+   "productionKwh": 4.182,
+   "consumptionKwh": 0.382,
+   "exportKwh": 3.8,
+   "priceEurPerKwh": 0.043
+  },
+  {
+   "hour": "2026-06-16T16:00",
+   "productionKwh": 3.582,
+   "consumptionKwh": 0.334,
+   "exportKwh": 3.248,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-16T17:00",
+   "productionKwh": 2.634,
+   "consumptionKwh": 1.1,
+   "exportKwh": 1.534,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-16T18:00",
+   "productionKwh": 1.51,
+   "consumptionKwh": 1.458,
+   "exportKwh": 0.052,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-16T19:00",
+   "productionKwh": 0.733,
+   "consumptionKwh": 1.132,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-16T20:00",
+   "productionKwh": 0.144,
+   "consumptionKwh": 1.233,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-16T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.435,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.178
+  },
+  {
+   "hour": "2026-06-16T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.401,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.101
+  },
+  {
+   "hour": "2026-06-16T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.363,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-17T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.386,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-17T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.323,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.082
+  },
+  {
+   "hour": "2026-06-17T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.409,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.073
+  },
+  {
+   "hour": "2026-06-17T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.311,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-17T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.315,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-17T05:00",
+   "productionKwh": 0.047,
+   "consumptionKwh": 0.382,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-17T06:00",
+   "productionKwh": 0.264,
+   "consumptionKwh": 0.942,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-17T07:00",
+   "productionKwh": 0.538,
+   "consumptionKwh": 0.831,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-17T08:00",
+   "productionKwh": 0.868,
+   "consumptionKwh": 0.988,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-17T09:00",
+   "productionKwh": 1.176,
+   "consumptionKwh": 0.41,
+   "exportKwh": 0.766,
+   "priceEurPerKwh": 0.122
+  },
+  {
+   "hour": "2026-06-17T10:00",
+   "productionKwh": 1.275,
+   "consumptionKwh": 0.323,
+   "exportKwh": 0.952,
+   "priceEurPerKwh": 0.064
+  },
+  {
+   "hour": "2026-06-17T11:00",
+   "productionKwh": 1.424,
+   "consumptionKwh": 0.401,
+   "exportKwh": 1.023,
+   "priceEurPerKwh": 0.069
+  },
+  {
+   "hour": "2026-06-17T12:00",
+   "productionKwh": 1.66,
+   "consumptionKwh": 0.74,
+   "exportKwh": 0.92,
+   "priceEurPerKwh": 0.06
+  },
+  {
+   "hour": "2026-06-17T13:00",
+   "productionKwh": 1.573,
+   "consumptionKwh": 0.575,
+   "exportKwh": 0.998,
+   "priceEurPerKwh": 0.05
+  },
+  {
+   "hour": "2026-06-17T14:00",
+   "productionKwh": 1.594,
+   "consumptionKwh": 0.323,
+   "exportKwh": 1.271,
+   "priceEurPerKwh": 0.059
+  },
+  {
+   "hour": "2026-06-17T15:00",
+   "productionKwh": 1.341,
+   "consumptionKwh": 0.3,
+   "exportKwh": 1.041,
+   "priceEurPerKwh": 0.067
+  },
+  {
+   "hour": "2026-06-17T16:00",
+   "productionKwh": 1.076,
+   "consumptionKwh": 0.385,
+   "exportKwh": 0.691,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-17T17:00",
+   "productionKwh": 0.805,
+   "consumptionKwh": 1.484,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-17T18:00",
+   "productionKwh": 0.559,
+   "consumptionKwh": 1.333,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-17T19:00",
+   "productionKwh": 0.253,
+   "consumptionKwh": 1.253,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.175
+  },
+  {
+   "hour": "2026-06-17T20:00",
+   "productionKwh": 0.049,
+   "consumptionKwh": 1.371,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.171
+  },
+  {
+   "hour": "2026-06-17T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.44,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-17T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.318,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-17T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.391,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.11
+  },
+  {
+   "hour": "2026-06-18T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.309,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-18T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.416,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.082
+  },
+  {
+   "hour": "2026-06-18T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.361,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.082
+  },
+  {
+   "hour": "2026-06-18T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.397,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-18T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.318,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-18T05:00",
+   "productionKwh": 0.052,
+   "consumptionKwh": 0.358,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-18T06:00",
+   "productionKwh": 0.259,
+   "consumptionKwh": 0.754,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.117
+  },
+  {
+   "hour": "2026-06-18T07:00",
+   "productionKwh": 0.497,
+   "consumptionKwh": 0.999,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.128
+  },
+  {
+   "hour": "2026-06-18T08:00",
+   "productionKwh": 0.859,
+   "consumptionKwh": 0.848,
+   "exportKwh": 0.011,
+   "priceEurPerKwh": 0.123
+  },
+  {
+   "hour": "2026-06-18T09:00",
+   "productionKwh": 1.091,
+   "consumptionKwh": 0.335,
+   "exportKwh": 0.756,
+   "priceEurPerKwh": 0.112
+  },
+  {
+   "hour": "2026-06-18T10:00",
+   "productionKwh": 1.366,
+   "consumptionKwh": 0.318,
+   "exportKwh": 1.048,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-18T11:00",
+   "productionKwh": 1.564,
+   "consumptionKwh": 0.413,
+   "exportKwh": 1.151,
+   "priceEurPerKwh": 0.055
+  },
+  {
+   "hour": "2026-06-18T12:00",
+   "productionKwh": 1.65,
+   "consumptionKwh": 0.709,
+   "exportKwh": 0.941,
+   "priceEurPerKwh": 0.06
+  },
+  {
+   "hour": "2026-06-18T13:00",
+   "productionKwh": 1.51,
+   "consumptionKwh": 0.685,
+   "exportKwh": 0.825,
+   "priceEurPerKwh": 0.058
+  },
+  {
+   "hour": "2026-06-18T14:00",
+   "productionKwh": 1.62,
+   "consumptionKwh": 0.353,
+   "exportKwh": 1.267,
+   "priceEurPerKwh": 0.064
+  },
+  {
+   "hour": "2026-06-18T15:00",
+   "productionKwh": 1.32,
+   "consumptionKwh": 0.354,
+   "exportKwh": 0.966,
+   "priceEurPerKwh": 0.075
+  },
+  {
+   "hour": "2026-06-18T16:00",
+   "productionKwh": 1.072,
+   "consumptionKwh": 0.326,
+   "exportKwh": 0.746,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-18T17:00",
+   "productionKwh": 0.846,
+   "consumptionKwh": 1.367,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-18T18:00",
+   "productionKwh": 0.511,
+   "consumptionKwh": 1.393,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-18T19:00",
+   "productionKwh": 0.261,
+   "consumptionKwh": 1.379,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-18T20:00",
+   "productionKwh": 0.052,
+   "consumptionKwh": 1.326,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.167
+  },
+  {
+   "hour": "2026-06-18T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.481,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.165
+  },
+  {
+   "hour": "2026-06-18T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.419,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.093
+  },
+  {
+   "hour": "2026-06-18T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.321,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.093
+  },
+  {
+   "hour": "2026-06-19T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.387,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-19T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.376,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-19T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.345,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-19T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.394,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-19T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.375,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-19T05:00",
+   "productionKwh": 0.095,
+   "consumptionKwh": 0.371,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.078
+  },
+  {
+   "hour": "2026-06-19T06:00",
+   "productionKwh": 0.531,
+   "consumptionKwh": 0.993,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.119
+  },
+  {
+   "hour": "2026-06-19T07:00",
+   "productionKwh": 1.072,
+   "consumptionKwh": 0.945,
+   "exportKwh": 0.127,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-19T08:00",
+   "productionKwh": 1.586,
+   "consumptionKwh": 0.937,
+   "exportKwh": 0.649,
+   "priceEurPerKwh": 0.128
+  },
+  {
+   "hour": "2026-06-19T09:00",
+   "productionKwh": 2.32,
+   "consumptionKwh": 0.383,
+   "exportKwh": 1.937,
+   "priceEurPerKwh": 0.114
+  },
+  {
+   "hour": "2026-06-19T10:00",
+   "productionKwh": 2.788,
+   "consumptionKwh": 0.376,
+   "exportKwh": 2.412,
+   "priceEurPerKwh": 0.052
+  },
+  {
+   "hour": "2026-06-19T11:00",
+   "productionKwh": 2.978,
+   "consumptionKwh": 0.374,
+   "exportKwh": 2.604,
+   "priceEurPerKwh": 0.027
+  },
+  {
+   "hour": "2026-06-19T12:00",
+   "productionKwh": 3.212,
+   "consumptionKwh": 0.73,
+   "exportKwh": 2.482,
+   "priceEurPerKwh": 0.03
+  },
+  {
+   "hour": "2026-06-19T13:00",
+   "productionKwh": 3.317,
+   "consumptionKwh": 0.609,
+   "exportKwh": 2.708,
+   "priceEurPerKwh": 0.024
+  },
+  {
+   "hour": "2026-06-19T14:00",
+   "productionKwh": 3.046,
+   "consumptionKwh": 0.374,
+   "exportKwh": 2.672,
+   "priceEurPerKwh": 0.033
+  },
+  {
+   "hour": "2026-06-19T15:00",
+   "productionKwh": 2.786,
+   "consumptionKwh": 0.411,
+   "exportKwh": 2.375,
+   "priceEurPerKwh": 0.047
+  },
+  {
+   "hour": "2026-06-19T16:00",
+   "productionKwh": 2.279,
+   "consumptionKwh": 0.393,
+   "exportKwh": 1.886,
+   "priceEurPerKwh": 0.075
+  },
+  {
+   "hour": "2026-06-19T17:00",
+   "productionKwh": 1.653,
+   "consumptionKwh": 1.489,
+   "exportKwh": 0.164,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-19T18:00",
+   "productionKwh": 1.067,
+   "consumptionKwh": 1.133,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-19T19:00",
+   "productionKwh": 0.547,
+   "consumptionKwh": 1.29,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-19T20:00",
+   "productionKwh": 0.102,
+   "consumptionKwh": 1.299,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-19T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.342,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-19T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.348,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.109
+  },
+  {
+   "hour": "2026-06-19T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.381,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.098
+  },
+  {
+   "hour": "2026-06-20T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.373,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-20T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.344,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-20T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.41,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-20T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.369,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-20T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.347,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-20T05:00",
+   "productionKwh": 0.081,
+   "consumptionKwh": 0.419,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-20T06:00",
+   "productionKwh": 0.382,
+   "consumptionKwh": 0.771,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.129
+  },
+  {
+   "hour": "2026-06-20T07:00",
+   "productionKwh": 0.742,
+   "consumptionKwh": 0.96,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.114
+  },
+  {
+   "hour": "2026-06-20T08:00",
+   "productionKwh": 1.269,
+   "consumptionKwh": 0.937,
+   "exportKwh": 0.332,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-20T09:00",
+   "productionKwh": 1.579,
+   "consumptionKwh": 0.379,
+   "exportKwh": 1.2,
+   "priceEurPerKwh": 0.113
+  },
+  {
+   "hour": "2026-06-20T10:00",
+   "productionKwh": 2.127,
+   "consumptionKwh": 0.348,
+   "exportKwh": 1.779,
+   "priceEurPerKwh": 0.062
+  },
+  {
+   "hour": "2026-06-20T11:00",
+   "productionKwh": 2.392,
+   "consumptionKwh": 0.377,
+   "exportKwh": 2.015,
+   "priceEurPerKwh": 0.039
+  },
+  {
+   "hour": "2026-06-20T12:00",
+   "productionKwh": 2.428,
+   "consumptionKwh": 1.068,
+   "exportKwh": 1.36,
+   "priceEurPerKwh": 0.018
+  },
+  {
+   "hour": "2026-06-20T13:00",
+   "productionKwh": 2.516,
+   "consumptionKwh": 1.036,
+   "exportKwh": 1.48,
+   "priceEurPerKwh": 0.033
+  },
+  {
+   "hour": "2026-06-20T14:00",
+   "productionKwh": 2.363,
+   "consumptionKwh": 0.356,
+   "exportKwh": 2.007,
+   "priceEurPerKwh": 0.04
+  },
+  {
+   "hour": "2026-06-20T15:00",
+   "productionKwh": 2.129,
+   "consumptionKwh": 0.341,
+   "exportKwh": 1.788,
+   "priceEurPerKwh": 0.056
+  },
+  {
+   "hour": "2026-06-20T16:00",
+   "productionKwh": 1.624,
+   "consumptionKwh": 0.357,
+   "exportKwh": 1.267,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-20T17:00",
+   "productionKwh": 1.162,
+   "consumptionKwh": 1.455,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-20T18:00",
+   "productionKwh": 0.771,
+   "consumptionKwh": 1.231,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-20T19:00",
+   "productionKwh": 0.388,
+   "consumptionKwh": 1.205,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-20T20:00",
+   "productionKwh": 0.076,
+   "consumptionKwh": 1.214,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-20T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.154,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-20T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.372,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.102
+  },
+  {
+   "hour": "2026-06-20T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.32,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.099
+  },
+  {
+   "hour": "2026-06-21T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.347,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-21T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.382,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-21T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.408,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-21T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.334,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-21T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.307,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.087
+  },
+  {
+   "hour": "2026-06-21T05:00",
+   "productionKwh": 0.103,
+   "consumptionKwh": 0.312,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-21T06:00",
+   "productionKwh": 0.506,
+   "consumptionKwh": 0.969,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.119
+  },
+  {
+   "hour": "2026-06-21T07:00",
+   "productionKwh": 1.07,
+   "consumptionKwh": 0.867,
+   "exportKwh": 0.203,
+   "priceEurPerKwh": 0.128
+  },
+  {
+   "hour": "2026-06-21T08:00",
+   "productionKwh": 1.706,
+   "consumptionKwh": 0.796,
+   "exportKwh": 0.91,
+   "priceEurPerKwh": 0.113
+  },
+  {
+   "hour": "2026-06-21T09:00",
+   "productionKwh": 2.261,
+   "consumptionKwh": 0.387,
+   "exportKwh": 1.874,
+   "priceEurPerKwh": 0.096
+  },
+  {
+   "hour": "2026-06-21T10:00",
+   "productionKwh": 2.638,
+   "consumptionKwh": 0.383,
+   "exportKwh": 2.255,
+   "priceEurPerKwh": 0.04
+  },
+  {
+   "hour": "2026-06-21T11:00",
+   "productionKwh": 2.971,
+   "consumptionKwh": 0.355,
+   "exportKwh": 2.616,
+   "priceEurPerKwh": 0.014
+  },
+  {
+   "hour": "2026-06-21T12:00",
+   "productionKwh": 3.503,
+   "consumptionKwh": 1.032,
+   "exportKwh": 2.471,
+   "priceEurPerKwh": -0.005
+  },
+  {
+   "hour": "2026-06-21T13:00",
+   "productionKwh": 3.183,
+   "consumptionKwh": 1.022,
+   "exportKwh": 2.161,
+   "priceEurPerKwh": -0.008
+  },
+  {
+   "hour": "2026-06-21T14:00",
+   "productionKwh": 2.852,
+   "consumptionKwh": 0.388,
+   "exportKwh": 2.464,
+   "priceEurPerKwh": 0.025
+  },
+  {
+   "hour": "2026-06-21T15:00",
+   "productionKwh": 2.842,
+   "consumptionKwh": 0.309,
+   "exportKwh": 2.533,
+   "priceEurPerKwh": 0.04
+  },
+  {
+   "hour": "2026-06-21T16:00",
+   "productionKwh": 2.315,
+   "consumptionKwh": 0.315,
+   "exportKwh": 2.0,
+   "priceEurPerKwh": 0.067
+  },
+  {
+   "hour": "2026-06-21T17:00",
+   "productionKwh": 1.634,
+   "consumptionKwh": 1.118,
+   "exportKwh": 0.516,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-21T18:00",
+   "productionKwh": 1.086,
+   "consumptionKwh": 1.212,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-21T19:00",
+   "productionKwh": 0.517,
+   "consumptionKwh": 1.462,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.166
+  },
+  {
+   "hour": "2026-06-21T20:00",
+   "productionKwh": 0.098,
+   "consumptionKwh": 1.173,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-21T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.218,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-21T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.418,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.107
+  },
+  {
+   "hour": "2026-06-21T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.322,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.1
+  },
+  {
+   "hour": "2026-06-22T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.336,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.076
+  },
+  {
+   "hour": "2026-06-22T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.375,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-22T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.386,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-22T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.304,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.076
+  },
+  {
+   "hour": "2026-06-22T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.321,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-22T05:00",
+   "productionKwh": 0.077,
+   "consumptionKwh": 0.378,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-22T06:00",
+   "productionKwh": 0.409,
+   "consumptionKwh": 0.904,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.122
+  },
+  {
+   "hour": "2026-06-22T07:00",
+   "productionKwh": 0.811,
+   "consumptionKwh": 0.93,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.122
+  },
+  {
+   "hour": "2026-06-22T08:00",
+   "productionKwh": 1.276,
+   "consumptionKwh": 0.786,
+   "exportKwh": 0.49,
+   "priceEurPerKwh": 0.123
+  },
+  {
+   "hour": "2026-06-22T09:00",
+   "productionKwh": 1.659,
+   "consumptionKwh": 0.391,
+   "exportKwh": 1.268,
+   "priceEurPerKwh": 0.102
+  },
+  {
+   "hour": "2026-06-22T10:00",
+   "productionKwh": 1.935,
+   "consumptionKwh": 0.302,
+   "exportKwh": 1.633,
+   "priceEurPerKwh": 0.068
+  },
+  {
+   "hour": "2026-06-22T11:00",
+   "productionKwh": 2.447,
+   "consumptionKwh": 0.378,
+   "exportKwh": 2.069,
+   "priceEurPerKwh": 0.046
+  },
+  {
+   "hour": "2026-06-22T12:00",
+   "productionKwh": 2.56,
+   "consumptionKwh": 0.731,
+   "exportKwh": 1.829,
+   "priceEurPerKwh": 0.043
+  },
+  {
+   "hour": "2026-06-22T13:00",
+   "productionKwh": 2.348,
+   "consumptionKwh": 0.621,
+   "exportKwh": 1.727,
+   "priceEurPerKwh": 0.04
+  },
+  {
+   "hour": "2026-06-22T14:00",
+   "productionKwh": 2.236,
+   "consumptionKwh": 0.35,
+   "exportKwh": 1.886,
+   "priceEurPerKwh": 0.052
+  },
+  {
+   "hour": "2026-06-22T15:00",
+   "productionKwh": 2.171,
+   "consumptionKwh": 0.304,
+   "exportKwh": 1.867,
+   "priceEurPerKwh": 0.064
+  },
+  {
+   "hour": "2026-06-22T16:00",
+   "productionKwh": 1.552,
+   "consumptionKwh": 0.312,
+   "exportKwh": 1.24,
+   "priceEurPerKwh": 0.087
+  },
+  {
+   "hour": "2026-06-22T17:00",
+   "productionKwh": 1.256,
+   "consumptionKwh": 1.464,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.169
+  },
+  {
+   "hour": "2026-06-22T18:00",
+   "productionKwh": 0.736,
+   "consumptionKwh": 1.232,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-22T19:00",
+   "productionKwh": 0.41,
+   "consumptionKwh": 1.492,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.17
+  },
+  {
+   "hour": "2026-06-22T20:00",
+   "productionKwh": 0.074,
+   "consumptionKwh": 1.107,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.173
+  },
+  {
+   "hour": "2026-06-22T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.129,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.16
+  },
+  {
+   "hour": "2026-06-22T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.381,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.092
+  },
+  {
+   "hour": "2026-06-22T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.308,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.107
+  },
+  {
+   "hour": "2026-06-23T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.331,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-23T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.389,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-23T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.389,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-23T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.391,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.076
+  },
+  {
+   "hour": "2026-06-23T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.359,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-23T05:00",
+   "productionKwh": 0.107,
+   "consumptionKwh": 0.409,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-23T06:00",
+   "productionKwh": 0.475,
+   "consumptionKwh": 0.741,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.128
+  },
+  {
+   "hour": "2026-06-23T07:00",
+   "productionKwh": 1.091,
+   "consumptionKwh": 0.906,
+   "exportKwh": 0.185,
+   "priceEurPerKwh": 0.118
+  },
+  {
+   "hour": "2026-06-23T08:00",
+   "productionKwh": 1.608,
+   "consumptionKwh": 0.901,
+   "exportKwh": 0.707,
+   "priceEurPerKwh": 0.129
+  },
+  {
+   "hour": "2026-06-23T09:00",
+   "productionKwh": 2.341,
+   "consumptionKwh": 0.372,
+   "exportKwh": 1.969,
+   "priceEurPerKwh": 0.103
+  },
+  {
+   "hour": "2026-06-23T10:00",
+   "productionKwh": 2.901,
+   "consumptionKwh": 0.387,
+   "exportKwh": 2.514,
+   "priceEurPerKwh": 0.053
+  },
+  {
+   "hour": "2026-06-23T11:00",
+   "productionKwh": 2.909,
+   "consumptionKwh": 0.416,
+   "exportKwh": 2.493,
+   "priceEurPerKwh": 0.027
+  },
+  {
+   "hour": "2026-06-23T12:00",
+   "productionKwh": 3.479,
+   "consumptionKwh": 0.59,
+   "exportKwh": 2.889,
+   "priceEurPerKwh": 0.031
+  },
+  {
+   "hour": "2026-06-23T13:00",
+   "productionKwh": 3.241,
+   "consumptionKwh": 0.73,
+   "exportKwh": 2.511,
+   "priceEurPerKwh": 0.024
+  },
+  {
+   "hour": "2026-06-23T14:00",
+   "productionKwh": 2.959,
+   "consumptionKwh": 0.39,
+   "exportKwh": 2.569,
+   "priceEurPerKwh": 0.032
+  },
+  {
+   "hour": "2026-06-23T15:00",
+   "productionKwh": 2.621,
+   "consumptionKwh": 0.374,
+   "exportKwh": 2.247,
+   "priceEurPerKwh": 0.056
+  },
+  {
+   "hour": "2026-06-23T16:00",
+   "productionKwh": 2.33,
+   "consumptionKwh": 0.371,
+   "exportKwh": 1.959,
+   "priceEurPerKwh": 0.085
+  },
+  {
+   "hour": "2026-06-23T17:00",
+   "productionKwh": 1.713,
+   "consumptionKwh": 1.069,
+   "exportKwh": 0.644,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-23T18:00",
+   "productionKwh": 1.115,
+   "consumptionKwh": 1.318,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.18
+  },
+  {
+   "hour": "2026-06-23T19:00",
+   "productionKwh": 0.492,
+   "consumptionKwh": 1.232,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.168
+  },
+  {
+   "hour": "2026-06-23T20:00",
+   "productionKwh": 0.105,
+   "consumptionKwh": 1.165,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.169
+  },
+  {
+   "hour": "2026-06-23T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.203,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.165
+  },
+  {
+   "hour": "2026-06-23T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.41,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.105
+  },
+  {
+   "hour": "2026-06-23T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.333,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.093
+  },
+  {
+   "hour": "2026-06-24T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.402,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-24T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.409,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.077
+  },
+  {
+   "hour": "2026-06-24T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.365,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-24T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.389,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-24T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.372,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-24T05:00",
+   "productionKwh": 0.1,
+   "consumptionKwh": 0.323,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.075
+  },
+  {
+   "hour": "2026-06-24T06:00",
+   "productionKwh": 0.532,
+   "consumptionKwh": 0.958,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.119
+  },
+  {
+   "hour": "2026-06-24T07:00",
+   "productionKwh": 0.993,
+   "consumptionKwh": 0.962,
+   "exportKwh": 0.031,
+   "priceEurPerKwh": 0.125
+  },
+  {
+   "hour": "2026-06-24T08:00",
+   "productionKwh": 1.587,
+   "consumptionKwh": 0.895,
+   "exportKwh": 0.692,
+   "priceEurPerKwh": 0.128
+  },
+  {
+   "hour": "2026-06-24T09:00",
+   "productionKwh": 2.358,
+   "consumptionKwh": 0.361,
+   "exportKwh": 1.997,
+   "priceEurPerKwh": 0.107
+  },
+  {
+   "hour": "2026-06-24T10:00",
+   "productionKwh": 2.751,
+   "consumptionKwh": 0.321,
+   "exportKwh": 2.43,
+   "priceEurPerKwh": 0.047
+  },
+  {
+   "hour": "2026-06-24T11:00",
+   "productionKwh": 2.916,
+   "consumptionKwh": 0.383,
+   "exportKwh": 2.533,
+   "priceEurPerKwh": 0.032
+  },
+  {
+   "hour": "2026-06-24T12:00",
+   "productionKwh": 3.285,
+   "consumptionKwh": 0.644,
+   "exportKwh": 2.641,
+   "priceEurPerKwh": 0.026
+  },
+  {
+   "hour": "2026-06-24T13:00",
+   "productionKwh": 3.077,
+   "consumptionKwh": 0.563,
+   "exportKwh": 2.514,
+   "priceEurPerKwh": 0.035
+  },
+  {
+   "hour": "2026-06-24T14:00",
+   "productionKwh": 3.007,
+   "consumptionKwh": 0.31,
+   "exportKwh": 2.697,
+   "priceEurPerKwh": 0.038
+  },
+  {
+   "hour": "2026-06-24T15:00",
+   "productionKwh": 2.833,
+   "consumptionKwh": 0.317,
+   "exportKwh": 2.516,
+   "priceEurPerKwh": 0.055
+  },
+  {
+   "hour": "2026-06-24T16:00",
+   "productionKwh": 2.173,
+   "consumptionKwh": 0.361,
+   "exportKwh": 1.812,
+   "priceEurPerKwh": 0.068
+  },
+  {
+   "hour": "2026-06-24T17:00",
+   "productionKwh": 1.537,
+   "consumptionKwh": 1.496,
+   "exportKwh": 0.041,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-24T18:00",
+   "productionKwh": 1.058,
+   "consumptionKwh": 1.311,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.165
+  },
+  {
+   "hour": "2026-06-24T19:00",
+   "productionKwh": 0.534,
+   "consumptionKwh": 1.249,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-24T20:00",
+   "productionKwh": 0.105,
+   "consumptionKwh": 1.421,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-24T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.079,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.164
+  },
+  {
+   "hour": "2026-06-24T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.308,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.091
+  },
+  {
+   "hour": "2026-06-24T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.404,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.099
+  },
+  {
+   "hour": "2026-06-25T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.376,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-25T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.309,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.076
+  },
+  {
+   "hour": "2026-06-25T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.308,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-25T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.32,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.087
+  },
+  {
+   "hour": "2026-06-25T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.326,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.084
+  },
+  {
+   "hour": "2026-06-25T05:00",
+   "productionKwh": 0.072,
+   "consumptionKwh": 0.413,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-25T06:00",
+   "productionKwh": 0.358,
+   "consumptionKwh": 0.887,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-25T07:00",
+   "productionKwh": 0.846,
+   "consumptionKwh": 0.799,
+   "exportKwh": 0.047,
+   "priceEurPerKwh": 0.12
+  },
+  {
+   "hour": "2026-06-25T08:00",
+   "productionKwh": 1.287,
+   "consumptionKwh": 0.949,
+   "exportKwh": 0.338,
+   "priceEurPerKwh": 0.12
+  },
+  {
+   "hour": "2026-06-25T09:00",
+   "productionKwh": 1.567,
+   "consumptionKwh": 0.336,
+   "exportKwh": 1.231,
+   "priceEurPerKwh": 0.1
+  },
+  {
+   "hour": "2026-06-25T10:00",
+   "productionKwh": 1.941,
+   "consumptionKwh": 0.389,
+   "exportKwh": 1.552,
+   "priceEurPerKwh": 0.064
+  },
+  {
+   "hour": "2026-06-25T11:00",
+   "productionKwh": 2.279,
+   "consumptionKwh": 0.377,
+   "exportKwh": 1.902,
+   "priceEurPerKwh": 0.048
+  },
+  {
+   "hour": "2026-06-25T12:00",
+   "productionKwh": 2.391,
+   "consumptionKwh": 0.641,
+   "exportKwh": 1.75,
+   "priceEurPerKwh": 0.039
+  },
+  {
+   "hour": "2026-06-25T13:00",
+   "productionKwh": 2.394,
+   "consumptionKwh": 0.653,
+   "exportKwh": 1.741,
+   "priceEurPerKwh": 0.048
+  },
+  {
+   "hour": "2026-06-25T14:00",
+   "productionKwh": 2.447,
+   "consumptionKwh": 0.407,
+   "exportKwh": 2.04,
+   "priceEurPerKwh": 0.048
+  },
+  {
+   "hour": "2026-06-25T15:00",
+   "productionKwh": 2.164,
+   "consumptionKwh": 0.395,
+   "exportKwh": 1.769,
+   "priceEurPerKwh": 0.056
+  },
+  {
+   "hour": "2026-06-25T16:00",
+   "productionKwh": 1.755,
+   "consumptionKwh": 0.307,
+   "exportKwh": 1.448,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-25T17:00",
+   "productionKwh": 1.217,
+   "consumptionKwh": 1.39,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-25T18:00",
+   "productionKwh": 0.851,
+   "consumptionKwh": 1.468,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.168
+  },
+  {
+   "hour": "2026-06-25T19:00",
+   "productionKwh": 0.356,
+   "consumptionKwh": 1.095,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.179
+  },
+  {
+   "hour": "2026-06-25T20:00",
+   "productionKwh": 0.073,
+   "consumptionKwh": 1.165,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-25T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.208,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.175
+  },
+  {
+   "hour": "2026-06-25T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.353,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.108
+  },
+  {
+   "hour": "2026-06-25T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.316,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.098
+  },
+  {
+   "hour": "2026-06-26T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.331,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.087
+  },
+  {
+   "hour": "2026-06-26T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.318,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-26T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.408,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.072
+  },
+  {
+   "hour": "2026-06-26T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.304,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-26T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.323,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-26T05:00",
+   "productionKwh": 0.122,
+   "consumptionKwh": 0.329,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-26T06:00",
+   "productionKwh": 0.627,
+   "consumptionKwh": 1.017,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.13
+  },
+  {
+   "hour": "2026-06-26T07:00",
+   "productionKwh": 1.412,
+   "consumptionKwh": 0.752,
+   "exportKwh": 0.66,
+   "priceEurPerKwh": 0.116
+  },
+  {
+   "hour": "2026-06-26T08:00",
+   "productionKwh": 2.195,
+   "consumptionKwh": 0.74,
+   "exportKwh": 1.455,
+   "priceEurPerKwh": 0.125
+  },
+  {
+   "hour": "2026-06-26T09:00",
+   "productionKwh": 2.695,
+   "consumptionKwh": 0.417,
+   "exportKwh": 2.278,
+   "priceEurPerKwh": 0.094
+  },
+  {
+   "hour": "2026-06-26T10:00",
+   "productionKwh": 3.552,
+   "consumptionKwh": 0.339,
+   "exportKwh": 3.213,
+   "priceEurPerKwh": 0.037
+  },
+  {
+   "hour": "2026-06-26T11:00",
+   "productionKwh": 3.54,
+   "consumptionKwh": 0.399,
+   "exportKwh": 3.141,
+   "priceEurPerKwh": 0.022
+  },
+  {
+   "hour": "2026-06-26T12:00",
+   "productionKwh": 3.869,
+   "consumptionKwh": 0.652,
+   "exportKwh": 3.217,
+   "priceEurPerKwh": 0.017
+  },
+  {
+   "hour": "2026-06-26T13:00",
+   "productionKwh": 3.889,
+   "consumptionKwh": 0.682,
+   "exportKwh": 3.207,
+   "priceEurPerKwh": 0.002
+  },
+  {
+   "hour": "2026-06-26T14:00",
+   "productionKwh": 3.645,
+   "consumptionKwh": 0.392,
+   "exportKwh": 3.253,
+   "priceEurPerKwh": 0.026
+  },
+  {
+   "hour": "2026-06-26T15:00",
+   "productionKwh": 3.233,
+   "consumptionKwh": 0.307,
+   "exportKwh": 2.926,
+   "priceEurPerKwh": 0.036
+  },
+  {
+   "hour": "2026-06-26T16:00",
+   "productionKwh": 2.83,
+   "consumptionKwh": 0.358,
+   "exportKwh": 2.472,
+   "priceEurPerKwh": 0.069
+  },
+  {
+   "hour": "2026-06-26T17:00",
+   "productionKwh": 1.976,
+   "consumptionKwh": 1.33,
+   "exportKwh": 0.646,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-26T18:00",
+   "productionKwh": 1.389,
+   "consumptionKwh": 1.318,
+   "exportKwh": 0.071,
+   "priceEurPerKwh": 0.164
+  },
+  {
+   "hour": "2026-06-26T19:00",
+   "productionKwh": 0.598,
+   "consumptionKwh": 1.383,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.168
+  },
+  {
+   "hour": "2026-06-26T20:00",
+   "productionKwh": 0.13,
+   "consumptionKwh": 1.087,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-26T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.431,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.177
+  },
+  {
+   "hour": "2026-06-26T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.299,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.108
+  },
+  {
+   "hour": "2026-06-26T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.404,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.095
+  },
+  {
+   "hour": "2026-06-27T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.418,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-27T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.368,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.087
+  },
+  {
+   "hour": "2026-06-27T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.412,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-27T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.341,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.075
+  },
+  {
+   "hour": "2026-06-27T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.409,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-27T05:00",
+   "productionKwh": 0.106,
+   "consumptionKwh": 0.368,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.088
+  },
+  {
+   "hour": "2026-06-27T06:00",
+   "productionKwh": 0.496,
+   "consumptionKwh": 0.755,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.125
+  },
+  {
+   "hour": "2026-06-27T07:00",
+   "productionKwh": 1.052,
+   "consumptionKwh": 0.73,
+   "exportKwh": 0.322,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-27T08:00",
+   "productionKwh": 1.562,
+   "consumptionKwh": 0.795,
+   "exportKwh": 0.767,
+   "priceEurPerKwh": 0.112
+  },
+  {
+   "hour": "2026-06-27T09:00",
+   "productionKwh": 2.267,
+   "consumptionKwh": 0.318,
+   "exportKwh": 1.949,
+   "priceEurPerKwh": 0.099
+  },
+  {
+   "hour": "2026-06-27T10:00",
+   "productionKwh": 2.736,
+   "consumptionKwh": 0.415,
+   "exportKwh": 2.321,
+   "priceEurPerKwh": 0.03
+  },
+  {
+   "hour": "2026-06-27T11:00",
+   "productionKwh": 3.268,
+   "consumptionKwh": 0.388,
+   "exportKwh": 2.88,
+   "priceEurPerKwh": 0.01
+  },
+  {
+   "hour": "2026-06-27T12:00",
+   "productionKwh": 3.421,
+   "consumptionKwh": 1.019,
+   "exportKwh": 2.402,
+   "priceEurPerKwh": 0.001
+  },
+  {
+   "hour": "2026-06-27T13:00",
+   "productionKwh": 3.121,
+   "consumptionKwh": 0.955,
+   "exportKwh": 2.166,
+   "priceEurPerKwh": -0.001
+  },
+  {
+   "hour": "2026-06-27T14:00",
+   "productionKwh": 2.875,
+   "consumptionKwh": 0.319,
+   "exportKwh": 2.556,
+   "priceEurPerKwh": 0.011
+  },
+  {
+   "hour": "2026-06-27T15:00",
+   "productionKwh": 2.699,
+   "consumptionKwh": 0.369,
+   "exportKwh": 2.33,
+   "priceEurPerKwh": 0.045
+  },
+  {
+   "hour": "2026-06-27T16:00",
+   "productionKwh": 2.093,
+   "consumptionKwh": 0.312,
+   "exportKwh": 1.781,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-27T17:00",
+   "productionKwh": 1.666,
+   "consumptionKwh": 1.162,
+   "exportKwh": 0.504,
+   "priceEurPerKwh": 0.165
+  },
+  {
+   "hour": "2026-06-27T18:00",
+   "productionKwh": 1.088,
+   "consumptionKwh": 1.265,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.168
+  },
+  {
+   "hour": "2026-06-27T19:00",
+   "productionKwh": 0.548,
+   "consumptionKwh": 1.071,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.173
+  },
+  {
+   "hour": "2026-06-27T20:00",
+   "productionKwh": 0.104,
+   "consumptionKwh": 1.324,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-27T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.487,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.161
+  },
+  {
+   "hour": "2026-06-27T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.347,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.107
+  },
+  {
+   "hour": "2026-06-27T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.401,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.101
+  },
+  {
+   "hour": "2026-06-28T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.401,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-28T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.415,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-28T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.349,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.083
+  },
+  {
+   "hour": "2026-06-28T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.363,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.071
+  },
+  {
+   "hour": "2026-06-28T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.359,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.07
+  },
+  {
+   "hour": "2026-06-28T05:00",
+   "productionKwh": 0.142,
+   "consumptionKwh": 0.416,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.086
+  },
+  {
+   "hour": "2026-06-28T06:00",
+   "productionKwh": 0.82,
+   "consumptionKwh": 0.911,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-28T07:00",
+   "productionKwh": 1.684,
+   "consumptionKwh": 0.986,
+   "exportKwh": 0.698,
+   "priceEurPerKwh": 0.111
+  },
+  {
+   "hour": "2026-06-28T08:00",
+   "productionKwh": 2.537,
+   "consumptionKwh": 0.802,
+   "exportKwh": 1.735,
+   "priceEurPerKwh": 0.124
+  },
+  {
+   "hour": "2026-06-28T09:00",
+   "productionKwh": 3.223,
+   "consumptionKwh": 0.364,
+   "exportKwh": 2.859,
+   "priceEurPerKwh": 0.102
+  },
+  {
+   "hour": "2026-06-28T10:00",
+   "productionKwh": 4.146,
+   "consumptionKwh": 0.328,
+   "exportKwh": 3.818,
+   "priceEurPerKwh": 0.015
+  },
+  {
+   "hour": "2026-06-28T11:00",
+   "productionKwh": 4.553,
+   "consumptionKwh": 0.414,
+   "exportKwh": 4.139,
+   "priceEurPerKwh": -0.026
+  },
+  {
+   "hour": "2026-06-28T12:00",
+   "productionKwh": 4.733,
+   "consumptionKwh": 1.023,
+   "exportKwh": 3.71,
+   "priceEurPerKwh": -0.05
+  },
+  {
+   "hour": "2026-06-28T13:00",
+   "productionKwh": 4.949,
+   "consumptionKwh": 1.125,
+   "exportKwh": 3.824,
+   "priceEurPerKwh": -0.042
+  },
+  {
+   "hour": "2026-06-28T14:00",
+   "productionKwh": 4.436,
+   "consumptionKwh": 0.355,
+   "exportKwh": 4.081,
+   "priceEurPerKwh": -0.022
+  },
+  {
+   "hour": "2026-06-28T15:00",
+   "productionKwh": 3.85,
+   "consumptionKwh": 0.313,
+   "exportKwh": 3.537,
+   "priceEurPerKwh": 0.008
+  },
+  {
+   "hour": "2026-06-28T16:00",
+   "productionKwh": 3.234,
+   "consumptionKwh": 0.347,
+   "exportKwh": 2.887,
+   "priceEurPerKwh": 0.059
+  },
+  {
+   "hour": "2026-06-28T17:00",
+   "productionKwh": 2.385,
+   "consumptionKwh": 1.101,
+   "exportKwh": 1.284,
+   "priceEurPerKwh": 0.171
+  },
+  {
+   "hour": "2026-06-28T18:00",
+   "productionKwh": 1.674,
+   "consumptionKwh": 1.329,
+   "exportKwh": 0.345,
+   "priceEurPerKwh": 0.171
+  },
+  {
+   "hour": "2026-06-28T19:00",
+   "productionKwh": 0.786,
+   "consumptionKwh": 1.151,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.174
+  },
+  {
+   "hour": "2026-06-28T20:00",
+   "productionKwh": 0.15,
+   "consumptionKwh": 1.302,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-28T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.198,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.165
+  },
+  {
+   "hour": "2026-06-28T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.36,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.098
+  },
+  {
+   "hour": "2026-06-28T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.299,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.097
+  },
+  {
+   "hour": "2026-06-29T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.327,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-29T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.332,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.09
+  },
+  {
+   "hour": "2026-06-29T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.392,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.073
+  },
+  {
+   "hour": "2026-06-29T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.404,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-29T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.345,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.079
+  },
+  {
+   "hour": "2026-06-29T05:00",
+   "productionKwh": 0.168,
+   "consumptionKwh": 0.311,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.075
+  },
+  {
+   "hour": "2026-06-29T06:00",
+   "productionKwh": 0.887,
+   "consumptionKwh": 0.942,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.113
+  },
+  {
+   "hour": "2026-06-29T07:00",
+   "productionKwh": 1.671,
+   "consumptionKwh": 0.827,
+   "exportKwh": 0.844,
+   "priceEurPerKwh": 0.124
+  },
+  {
+   "hour": "2026-06-29T08:00",
+   "productionKwh": 2.724,
+   "consumptionKwh": 0.975,
+   "exportKwh": 1.749,
+   "priceEurPerKwh": 0.126
+  },
+  {
+   "hour": "2026-06-29T09:00",
+   "productionKwh": 3.609,
+   "consumptionKwh": 0.388,
+   "exportKwh": 3.221,
+   "priceEurPerKwh": 0.104
+  },
+  {
+   "hour": "2026-06-29T10:00",
+   "productionKwh": 4.562,
+   "consumptionKwh": 0.356,
+   "exportKwh": 4.206,
+   "priceEurPerKwh": 0.036
+  },
+  {
+   "hour": "2026-06-29T11:00",
+   "productionKwh": 5.117,
+   "consumptionKwh": 0.41,
+   "exportKwh": 4.707,
+   "priceEurPerKwh": -0.006
+  },
+  {
+   "hour": "2026-06-29T12:00",
+   "productionKwh": 5.558,
+   "consumptionKwh": 0.553,
+   "exportKwh": 5.005,
+   "priceEurPerKwh": -0.009
+  },
+  {
+   "hour": "2026-06-29T13:00",
+   "productionKwh": 5.327,
+   "consumptionKwh": 0.666,
+   "exportKwh": 4.661,
+   "priceEurPerKwh": -0.005
+  },
+  {
+   "hour": "2026-06-29T14:00",
+   "productionKwh": 5.013,
+   "consumptionKwh": 0.349,
+   "exportKwh": 4.664,
+   "priceEurPerKwh": 0.007
+  },
+  {
+   "hour": "2026-06-29T15:00",
+   "productionKwh": 4.638,
+   "consumptionKwh": 0.372,
+   "exportKwh": 4.266,
+   "priceEurPerKwh": 0.028
+  },
+  {
+   "hour": "2026-06-29T16:00",
+   "productionKwh": 3.573,
+   "consumptionKwh": 0.354,
+   "exportKwh": 3.219,
+   "priceEurPerKwh": 0.074
+  },
+  {
+   "hour": "2026-06-29T17:00",
+   "productionKwh": 2.591,
+   "consumptionKwh": 1.233,
+   "exportKwh": 1.358,
+   "priceEurPerKwh": 0.171
+  },
+  {
+   "hour": "2026-06-29T18:00",
+   "productionKwh": 1.684,
+   "consumptionKwh": 1.203,
+   "exportKwh": 0.481,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-29T19:00",
+   "productionKwh": 0.873,
+   "consumptionKwh": 1.281,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.169
+  },
+  {
+   "hour": "2026-06-29T20:00",
+   "productionKwh": 0.155,
+   "consumptionKwh": 1.196,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.163
+  },
+  {
+   "hour": "2026-06-29T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.317,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.162
+  },
+  {
+   "hour": "2026-06-29T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.337,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.107
+  },
+  {
+   "hour": "2026-06-29T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.415,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.094
+  },
+  {
+   "hour": "2026-06-30T00:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.409,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.07
+  },
+  {
+   "hour": "2026-06-30T01:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.367,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-30T02:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.392,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.081
+  },
+  {
+   "hour": "2026-06-30T03:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.361,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.08
+  },
+  {
+   "hour": "2026-06-30T04:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.345,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.077
+  },
+  {
+   "hour": "2026-06-30T05:00",
+   "productionKwh": 0.136,
+   "consumptionKwh": 0.341,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.089
+  },
+  {
+   "hour": "2026-06-30T06:00",
+   "productionKwh": 0.702,
+   "consumptionKwh": 0.879,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.112
+  },
+  {
+   "hour": "2026-06-30T07:00",
+   "productionKwh": 1.386,
+   "consumptionKwh": 0.842,
+   "exportKwh": 0.544,
+   "priceEurPerKwh": 0.121
+  },
+  {
+   "hour": "2026-06-30T08:00",
+   "productionKwh": 2.232,
+   "consumptionKwh": 0.984,
+   "exportKwh": 1.248,
+   "priceEurPerKwh": 0.129
+  },
+  {
+   "hour": "2026-06-30T09:00",
+   "productionKwh": 2.963,
+   "consumptionKwh": 0.351,
+   "exportKwh": 2.612,
+   "priceEurPerKwh": 0.105
+  },
+  {
+   "hour": "2026-06-30T10:00",
+   "productionKwh": 3.894,
+   "consumptionKwh": 0.34,
+   "exportKwh": 3.554,
+   "priceEurPerKwh": 0.042
+  },
+  {
+   "hour": "2026-06-30T11:00",
+   "productionKwh": 4.288,
+   "consumptionKwh": 0.318,
+   "exportKwh": 3.97,
+   "priceEurPerKwh": 0.013
+  },
+  {
+   "hour": "2026-06-30T12:00",
+   "productionKwh": 4.656,
+   "consumptionKwh": 0.74,
+   "exportKwh": 3.916,
+   "priceEurPerKwh": 0.004
+  },
+  {
+   "hour": "2026-06-30T13:00",
+   "productionKwh": 4.077,
+   "consumptionKwh": 0.756,
+   "exportKwh": 3.321,
+   "priceEurPerKwh": 0.007
+  },
+  {
+   "hour": "2026-06-30T14:00",
+   "productionKwh": 4.291,
+   "consumptionKwh": 0.419,
+   "exportKwh": 3.872,
+   "priceEurPerKwh": 0.025
+  },
+  {
+   "hour": "2026-06-30T15:00",
+   "productionKwh": 3.574,
+   "consumptionKwh": 0.317,
+   "exportKwh": 3.257,
+   "priceEurPerKwh": 0.037
+  },
+  {
+   "hour": "2026-06-30T16:00",
+   "productionKwh": 2.974,
+   "consumptionKwh": 0.359,
+   "exportKwh": 2.615,
+   "priceEurPerKwh": 0.067
+  },
+  {
+   "hour": "2026-06-30T17:00",
+   "productionKwh": 2.099,
+   "consumptionKwh": 1.338,
+   "exportKwh": 0.761,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-30T18:00",
+   "productionKwh": 1.382,
+   "consumptionKwh": 1.497,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.173
+  },
+  {
+   "hour": "2026-06-30T19:00",
+   "productionKwh": 0.635,
+   "consumptionKwh": 1.242,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.176
+  },
+  {
+   "hour": "2026-06-30T20:00",
+   "productionKwh": 0.13,
+   "consumptionKwh": 1.365,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.16
+  },
+  {
+   "hour": "2026-06-30T21:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 1.431,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.172
+  },
+  {
+   "hour": "2026-06-30T22:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.322,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.1
+  },
+  {
+   "hour": "2026-06-30T23:00",
+   "productionKwh": 0.0,
+   "consumptionKwh": 0.33,
+   "exportKwh": 0.0,
+   "priceEurPerKwh": 0.103
+  }
+ ]
+}
